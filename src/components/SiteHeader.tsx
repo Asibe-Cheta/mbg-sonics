@@ -1,11 +1,12 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export function SiteHeader() {
   return (
     <header className="border-b border-white/10">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-5">
-        <Link href="/" className="text-xl font-bold tracking-tight text-white">
-          MBG <span className="text-brand-light">Sonics</span>
+        <Link href="/">
+          <Image src="/mbg-main-transparent.png" alt="MBG Sonics" width={1027} height={892} className="h-12 w-auto sm:h-14" priority />
         </Link>
         <Link
           href="/submit"

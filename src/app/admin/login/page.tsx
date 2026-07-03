@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, FormEvent } from "react";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 
 export default function AdminLoginPage() {
@@ -41,8 +42,11 @@ export default function AdminLoginPage() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-neutral-950 px-6">
       <div className="w-full max-w-sm">
-        <h1 className="text-center text-2xl font-extrabold text-white">
-          MBG Sonics Admin
+        <div className="flex justify-center">
+          <Image src="/mbg-main-transparent.png" alt="MBG Sonics" width={1027} height={892} className="h-20 w-auto" priority />
+        </div>
+        <h1 className="mt-2 text-center text-2xl font-extrabold text-white">
+          Admin
         </h1>
         <form onSubmit={handleSubmit} className="mt-8 space-y-4">
           <div>
